@@ -1,0 +1,16 @@
+playwright==1.40.0
+python-dotenv==1.0.0
+selenium-stealth==1.0.6
+undetected-chromedriver==3.5.4
+beautifulsoup4==4.12.2
+lxml==4.9.3
+requests==2.31.0
+email-validator==2.1.0
+pandas>=2.2.0
+openpyxl==3.1.2
+flask==3.0.0
+flask-cors==4.0.0
+python-dateutil==2.8.2
+faker==20.1.0
+openai>=1.0.0
+
